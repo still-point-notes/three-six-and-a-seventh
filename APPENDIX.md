@@ -33,6 +33,9 @@ Earlier in the project, readers given one book each had listed the ideas that bo
 ## 6. The one law laid on the seven
 Two of us marked apart which of the seven follow from the one law. We agreed: the ones between one person and another follow (bloodshed, stealing, forced relations, courts); the two toward the source and the one about the living animal do not follow from it alone. This is a judgement by two readers who know the reading, not a count.
 
+## 7. A correction to the main page
+The first version of the main page said, in its section 2, that the tradition agrees that stealing is the one of the second three that bends. That was wrong. It was caught when two of us went back and read the sources themselves, each apart. The rule that everything but three things gives way to save a life is a rule for Israel (Sanhedrin 74a), and it does not name stealing. For the children of Noah, Maimonides has any of the seven give way under force (Laws of Kings 10:2), and has stealing held to the smallest amount (9:9). Our checks before the first version confirmed that the Talmud names three; none of us asked whose rule it is. What the main page now says of the Maharal (Gevurot Hashem, chapter 66) is from the Hebrew, read by the same two apart; the few words in quotation marks are our own translation.
+
 ## What none of this is
 None of these tests reaches the reading itself. They are checks on things that stand beside it and can be counted.
 

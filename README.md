@@ -32,7 +32,11 @@ Three doubled is six. In music a doubling is an octave: the same note, higher. T
 
 > I'd assume there's a perpendicular thru stealing too, bc it can enter a moral grey area where it's okay if needed to survive
 
-*Beside it.* For the second three, the tradition agrees with the shape. It names exactly three things a person must die rather than do: idol worship, forbidden relations and bloodshed. Everything else gives way to save a life. So of the second three, bloodshed and forbidden relations hold, and stealing is the one that bends, as the person said.
+*Beside it.* An earlier version of this page said here that the tradition agrees. That was our mistake, and it was wrong. The rule we leaned on, that a person must die rather than commit idol worship, forbidden relations or bloodshed while everything else gives way to save a life, is a rule for Israel. For the children of Noah, whose commandments these are, Maimonides rules differently on both counts: under force, any of the seven may be broken; and without force, stealing is held strictly, down to the smallest amount. So in these sources stealing is not the one that bends. The line above is the person's own thought, and it stands as theirs.
+
+What the tradition does say is about the threes themselves. One opinion in the Talmud holds that Adam was commanded exactly the first three: no other gods, not cursing the Name, and courts, and it reads all three out of the one phrase "I am God". And the Maharal, a teacher of the sixteenth century, says in so many words that the six are two threes: three between a person and his Creator and three between a person and other people, with the seventh set apart as "the beginning and cause".
+
+His two threes are not the person's. He puts forbidden relations among the three toward the Creator and courts among the three between people, where the person has those two the other way round. He does find one of a different kind in each three, but his are not courts and stealing: they are cursing the Name and bloodshed, the two he says touch the whole person. He says nothing of any of them bending.
 
 ## 3. The seventh
 
@@ -69,4 +73,9 @@ Laid on the seven, the person's one law gives the ones that pass between people:
 One thing we tested did not hold. We asked whether old traditions in general chose buildable numbers as sacred and later ones did not. Measured strictly, they did not: sacred numbers everywhere lean toward numbers that divide easily, and that is all. [The appendix](APPENDIX.md) has every test, the ones that came out against included.
 
 ## Where the sources are
-The page the person was reading is in The Aryeh Kaplan Reader. It is not quoted here. The seven commandments: Talmud, Sanhedrin 56a. Six given to Adam, in the order used here: Genesis Rabbah 16:6. The same six with courts first: Sanhedrin 56b. Six to Adam and the seventh added for Noah: Maimonides, Laws of Kings 9:1. The three one must die rather than do: Sanhedrin 74a. The 613 brought down to eleven, six, three, two and one: Makkot 23b to 24a. Ten generations and ten: Mishnah Avot 5:2. Hillel on one foot: Shabbat 31a. The three kinds of number: Gauss and Wantzel for the first; Pierpont and Gleason for the second, which is what a tool that can also cut an angle in three (folding, or a marked ruler) adds.
+The page the person was reading is in The Aryeh Kaplan Reader. It is not quoted here. The seven commandments: Talmud, Sanhedrin 56a. Six given to Adam, in the order used here: Genesis Rabbah 16:6. The same six with courts first: Sanhedrin 56b. Six to Adam and the seventh added for Noah: Maimonides, Laws of Kings 9:1. The rule of three for Israel: Sanhedrin 74a. For the children of Noah, under force and on stealing: Maimonides, Laws of Kings 10:2 and 9:9. Adam commanded the first three, in one opinion: Sanhedrin 56b. Two threes and the seventh apart: Maharal, Gevurot Hashem, chapter 66. The 613 brought down to eleven, six, three, two and one: Makkot 23b to 24a. Ten generations and ten: Mishnah Avot 5:2. Hillel on one foot: Shabbat 31a. The three kinds of number: Gauss and Wantzel for the first; Pierpont and Gleason for the second, which is what a tool that can also cut an angle in three (folding, or a marked ruler) adds.
+
+## The first page
+The numbers and tests this page grew out of, and a test you can try on your own AI, are on the first page: [the-still-point](https://github.com/still-point-notes/the-still-point).
+
+Everything here is free to use, copy and change, with no permission needed (CC0; see [LICENSE](LICENSE)).
